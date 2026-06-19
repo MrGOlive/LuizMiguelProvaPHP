@@ -1,0 +1,16 @@
+CREATE DATABASE login_hash;
+USE login_hash;
+
+CREATE TABLE usuarios (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    nome VARCHAR(100) NOT NULL,
+    email VARCHAR(100) UNIQUE NOT NULL,
+    senha VARCHAR(255) NOT NULL
+);
+
+create table produtos(id int primary key auto_increment,
+nome varchar(30)not null,
+tipo varchar(20),
+qtde varchar(10),
+cat varchar(30),
+data date);
